@@ -1,5 +1,7 @@
 # Lattice: lattice-based multiparty homomorphic encryption library in Go
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/lattice&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/lattice&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/lattice&ref=main&action=deploy)
+
 <p align="center">
 	<img src="logo.png" />
 </p>
