@@ -4,13 +4,13 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/multiparty"
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/schemes/ckks"
-	"github.com/luxfi/lattice/v7/utils"
-	"github.com/luxfi/lattice/v7/utils/bignum"
-	"github.com/luxfi/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/multiparty"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/schemes/ckks"
+	"lux.network/lattice/v7/utils"
+	"lux.network/lattice/v7/utils/bignum"
+	"lux.network/lattice/v7/utils/sampling"
 )
 
 // EncToShareProtocol is the structure storing the parameters and temporary buffers

@@ -19,7 +19,7 @@ import (
 //
 // The cap is a per-call ceiling on the destination slice length, NOT the
 // total bytes peeked from the reader. It exists to give downstream callers
-// (e.g. luxfi/warp) a predictable upper bound when they delegate parsing to
+// (e.g. lux.network/warp) a predictable upper bound when they delegate parsing to
 // this package without the full lattigo Poly wire walker.
 const DefaultMaxSliceLen = 1 << 20 // 1,048,576 entries
 
@@ -39,7 +39,7 @@ var (
 	// the unchanged tail (c[buffered:] with buffered == 0) and exhaust the
 	// goroutine stack on an attacker-controlled wire prefix.
 	//
-	// Discovered via fuzzing in github.com/luxfi/warp/pulsar
+	// Discovered via fuzzing in lux.network/warp/pulsar
 	// (FuzzPulseDeserialize, regression seed ccdb090e0ca0007b, 2026-03-03).
 	ErrZeroProgress = errors.New("buffer: zero-progress slice read (short input)")
 

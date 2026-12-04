@@ -2,9 +2,9 @@
 package polynomial
 
 import (
-	"github.com/luxfi/lattice/v7/circuits/common/polynomial"
-	"github.com/luxfi/lattice/v7/schemes/bgv"
-	"github.com/luxfi/lattice/v7/utils/bignum"
+	"lux.network/lattice/v7/circuits/common/polynomial"
+	"lux.network/lattice/v7/schemes/bgv"
+	"lux.network/lattice/v7/utils/bignum"
 )
 
 // Polynomial is a type wrapping the type [polynomial.Polynomial].

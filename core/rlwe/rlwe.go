@@ -3,8 +3,8 @@
 package rlwe
 
 import (
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/ring/ringqp"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/ring/ringqp"
 )
 
 type EvaluatorProvider interface {

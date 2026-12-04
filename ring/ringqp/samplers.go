@@ -1,8 +1,8 @@
 package ringqp
 
 import (
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/utils/sampling"
 )
 
 // UniformSampler is a type for sampling polynomials in Ring.

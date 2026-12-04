@@ -6,10 +6,10 @@ import (
 	"math"
 	"math/bits"
 
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/schemes/bgv"
-	"github.com/luxfi/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/schemes/bgv"
+	"lux.network/lattice/v7/utils/sampling"
 )
 
 var flagShort = flag.Bool("short", false, "run the example with a smaller and insecure ring degree.")

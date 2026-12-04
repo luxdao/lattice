@@ -5,7 +5,7 @@ package gpu
 import (
 	"testing"
 
-	"github.com/luxfi/lattice/v7/ring"
+	"lux.network/lattice/v7/ring"
 )
 
 // TestDebug isolates the N=4096 divergence with minimal input.

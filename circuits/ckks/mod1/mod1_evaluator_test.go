@@ -8,11 +8,11 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/lattice/v7/circuits/ckks/polynomial"
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/schemes/ckks"
-	"github.com/luxfi/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/circuits/ckks/polynomial"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/schemes/ckks"
+	"lux.network/lattice/v7/utils/sampling"
 )
 
 func TestMod1(t *testing.T) {

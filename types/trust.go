@@ -10,10 +10,10 @@ package types
 // These enums are the single source of truth for ComputeTrustMode,
 // ConfidentialIOLevel, and WorkloadPrivacyClass across the Lux stack:
 //
-//	luxfi/lattice/types        -- canonical Go definitions (this file)
-//	luxfi/mpc/pkg/registry     -- worker / node capability records that
+//	lux.network/lattice/types        -- canonical Go definitions (this file)
+//	lux.network/mpc/pkg/registry     -- worker / node capability records that
 //	                              embed these enums
-//	luxfi/mpc/pkg/attestation  -- composite attestation envelopes that
+//	lux.network/mpc/pkg/attestation  -- composite attestation envelopes that
 //	                              carry an IOLevel field
 //	luxcpp/lattice/.../trust   -- byte-stable C++ mirror
 //

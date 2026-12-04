@@ -11,7 +11,7 @@ import (
 
 // truncReader is a Reader implementation that exposes a payload shorter
 // than what its Size() advertises. This mirrors the malicious wire format
-// discovered by luxfi/warp/pulsar's FuzzPulseDeserialize: a giant outer
+// discovered by lux.network/warp/pulsar's FuzzPulseDeserialize: a giant outer
 // length prefix combined with a few bytes of payload. Without the
 // zero-progress guard, ReadUint{16,32,64}Slice recurses on c[buffered:]
 // where buffered == 0, exhausting the goroutine stack.
@@ -70,7 +70,7 @@ func (r *truncReader) Discard(n int) (int, error) {
 }
 
 // TestReadUint64Slice_ZeroProgress is the regression test for the DoS
-// vulnerability discovered by github.com/luxfi/warp/pulsar's
+// vulnerability discovered by lux.network/warp/pulsar's
 // FuzzPulseDeserialize harness, regression seed ccdb090e0ca0007b. Prior
 // to the fix in cap.go + the iterative rewrite of ReadUint{16,32,64}Slice,
 // this test would crash with `runtime: goroutine stack exceeds limit`.

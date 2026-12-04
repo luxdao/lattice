@@ -5,7 +5,7 @@
 
 ## Project Overview
 
-Post-quantum lattice-based homomorphic encryption library. Go module `github.com/luxfi/lattice/v7` (Go 1.26.1).
+Post-quantum lattice-based homomorphic encryption library. Go module `lux.network/lattice/v7` (Go 1.26.1).
 
 ## Essential Commands
 

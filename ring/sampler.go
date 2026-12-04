@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/luxfi/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/utils/sampling"
 )
 
 const (

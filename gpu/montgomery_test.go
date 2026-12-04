@@ -6,12 +6,12 @@ import (
 	"math/rand/v2"
 	"testing"
 
-	"github.com/luxfi/lattice/v7/ring"
+	"lux.network/lattice/v7/ring"
 )
 
 // Standard test moduli used across the lattice tree. Q60[0] is a 60-bit
 // NTT-friendly prime; matches the production parameters in
-// luxfi/lattice/v7/core/parameters.
+// lux.network/lattice/v7/core/parameters.
 const (
 	mtN uint32 = 4096
 	mtQ uint64 = 0x1fffffffffe00001 // 2^61 - 2^21 + 1, NTT-friendly for N up to 2^21

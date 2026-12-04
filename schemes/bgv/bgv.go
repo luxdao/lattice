@@ -2,7 +2,7 @@
 package bgv
 
 import (
-	"github.com/luxfi/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/core/rlwe"
 )
 
 // NewPlaintext allocates a new [rlwe.Plaintext].

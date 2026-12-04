@@ -6,7 +6,7 @@ import (
 	"math"
 	"math/big"
 
-	"github.com/luxfi/lattice/v7/utils/bignum"
+	"lux.network/lattice/v7/utils/bignum"
 )
 
 const (

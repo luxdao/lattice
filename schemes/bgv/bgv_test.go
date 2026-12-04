@@ -12,9 +12,9 @@ import (
 	"github.com/stretchr/testify/require"
 	"golang.org/x/crypto/blake2b"
 
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/utils"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/utils"
 )
 
 var flagPrintNoise = flag.Bool("print-noise", false, "print the residual noise")

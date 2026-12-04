@@ -3,7 +3,7 @@ package rlwe
 import (
 	"math"
 
-	"github.com/luxfi/lattice/v7/ring"
+	"lux.network/lattice/v7/ring"
 )
 
 type Distribution struct {

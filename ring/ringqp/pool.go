@@ -3,8 +3,8 @@ package ringqp
 import (
 	"fmt"
 
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/utils/structs"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/utils/structs"
 )
 
 // BufferPool represents a pool of polys that can be used (concurrently) to instantiate temporary polynomials in RingQP.

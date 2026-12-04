@@ -3,10 +3,10 @@ package lintrans
 import (
 	"fmt"
 
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/ring/ringqp"
-	"github.com/luxfi/lattice/v7/schemes"
-	"github.com/luxfi/lattice/v7/utils"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/ring/ringqp"
+	"lux.network/lattice/v7/schemes"
+	"lux.network/lattice/v7/utils"
 )
 
 type Evaluator struct {

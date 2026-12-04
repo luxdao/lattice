@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/utils/sampling"
 	"github.com/stretchr/testify/require"
 )
 

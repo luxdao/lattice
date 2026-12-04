@@ -5,13 +5,13 @@ import (
 	"math"
 	"math/big"
 
-	"github.com/luxfi/lattice/v7/ring"
+	"lux.network/lattice/v7/ring"
 
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/ring/ringqp"
-	"github.com/luxfi/lattice/v7/utils"
-	"github.com/luxfi/lattice/v7/utils/bignum"
-	"github.com/luxfi/lattice/v7/utils/structs"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/ring/ringqp"
+	"lux.network/lattice/v7/utils"
+	"lux.network/lattice/v7/utils/bignum"
+	"lux.network/lattice/v7/utils/structs"
 )
 
 type Float interface {

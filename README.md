@@ -1,12 +1,12 @@
 # Lattice: lattice-based multiparty homomorphic encryption library in Go
 
-[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/lattice&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/lattice&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/lattice&ref=main&action=deploy)
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/lattice&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/lattice&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/lattice&ref=main&action=deploy)
 
 <p align="center">
 	<img src="logo.png" />
 </p>
 
-![Go tests](https://github.com/luxfi/lattice/actions/workflows/ci.yml/badge.svg)
+![Go tests](https://github.com/luxdao/lattice/actions/workflows/ci.yml/badge.svg)
 
 Lattice is a Go module that implements full-RNS Ring-Learning-With-Errors-based homomorphic-encryption
 primitives and Multiparty-Homomorphic-Encryption-based secure protocols. The library features:
@@ -106,7 +106,7 @@ Lattice package organization is given in the Figure above.
 ### Documentation
 
 The full documentation of the individual packages can be browsed as a web page using official
-Golang documentation rendering tool `pkgsite` or browsing the [Go doc](https://pkg.go.dev/github.com/luxfi/lattice/v6).
+Golang documentation rendering tool `pkgsite` or browsing the [Go doc](https://pkg.go.dev/lux.network/lattice/v6).
 
 ```bash
 $ go install golang.org/x/pkgsite/cmd/pkgsite@latest
@@ -123,12 +123,12 @@ Starting with the release of version 3.0.0, Lattice is maintained and supported
 by [Lux Industries Inc(https://lux.network).
 
 Also starting from version 3.0.0, the module name has changed to
-`github.com/luxfi/lattice/v[X]`, and the official repository has been moved to
-https://github.com/luxfi/lattice. This has the following implications for modules that depend
+`lux.network/lattice/v[X]`, and the official repository has been moved to
+https://github.com/luxdao/lattice. This has the following implications for modules that depend
 on Lattice:
 - Modules that require `github.com/ldsec/lattice/v2` will still build correctly.
-- To upgrade to a version X.y.z >= 3.0.0, depending modules must require `github.com/luxfi/lattice/v[X]/`,
-  for example by changing the imports to `github.com/luxfi/lattice/v[X]/[package]` and by
+- To upgrade to a version X.y.z >= 3.0.0, depending modules must require `lux.network/lattice/v[X]/`,
+  for example by changing the imports to `lux.network/lattice/v[X]/[package]` and by
   running `go mod tidy`.
 
 The current version of Lattice (v6.x.x) is fast-evolving and in constant development. Consequently,
@@ -160,7 +160,7 @@ being closed without acknowledgement.
 
 ## License
 
-Lattice is licensed under the Apache 2.0 License. See [LICENSE](https://github.com/luxfi/lattice/blob/master/LICENSE).
+Lattice is licensed under the Apache 2.0 License. See [LICENSE](https://github.com/luxdao/lattice/blob/master/LICENSE).
 
 ## Contact
 
@@ -174,7 +174,7 @@ Please use the following BibTex entry for citing Lattice:
 
     @misc{lattice,
 	    title = {Lattice v6},
-	    howpublished = {Online: \url{https://github.com/luxfi/lattice}},
+	    howpublished = {Online: \url{https://github.com/luxdao/lattice}},
 	    month = Aug,
 	    year = 2024,
 	    note = {EPFL-LDS, Tune Insight SA}

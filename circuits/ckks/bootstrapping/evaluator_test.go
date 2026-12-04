@@ -8,10 +8,10 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/schemes/ckks"
-	"github.com/luxfi/lattice/v7/utils"
-	"github.com/luxfi/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/schemes/ckks"
+	"lux.network/lattice/v7/utils"
+	"lux.network/lattice/v7/utils/sampling"
 )
 
 var minPrec float64 = 12.0

@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"math/bits"
 
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/utils"
-	"github.com/luxfi/lattice/v7/utils/bignum"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/utils"
+	"lux.network/lattice/v7/utils/bignum"
 )
 
 // Polynomial is a struct for representing plaintext polynomials

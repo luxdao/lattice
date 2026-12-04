@@ -10,8 +10,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/utils"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/utils"
 )
 
 const (

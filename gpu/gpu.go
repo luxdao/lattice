@@ -11,8 +11,8 @@ import (
 	"math/big"
 	"sync"
 
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/utils/sampling"
 )
 
 // GPUAvailable returns false when CGO is disabled.

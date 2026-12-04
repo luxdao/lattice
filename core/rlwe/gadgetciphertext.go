@@ -8,10 +8,10 @@ import (
 
 	"github.com/google/go-cmp/cmp"
 
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/ring/ringqp"
-	"github.com/luxfi/lattice/v7/utils/buffer"
-	"github.com/luxfi/lattice/v7/utils/structs"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/ring/ringqp"
+	"lux.network/lattice/v7/utils/buffer"
+	"lux.network/lattice/v7/utils/structs"
 )
 
 // GadgetCiphertext is a struct for storing an encrypted

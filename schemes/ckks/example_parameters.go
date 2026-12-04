@@ -1,8 +1,8 @@
 package ckks
 
 import (
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/ring"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/ring"
 )
 
 var (

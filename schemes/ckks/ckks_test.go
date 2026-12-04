@@ -13,10 +13,10 @@ import (
 	"github.com/stretchr/testify/require"
 	"golang.org/x/crypto/blake2b"
 
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/utils/bignum"
-	"github.com/luxfi/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/utils/bignum"
+	"lux.network/lattice/v7/utils/sampling"
 )
 
 var flagParamString = flag.String("params", "", "specify the test cryptographic parameters as a JSON string. Overrides -short and -long.")

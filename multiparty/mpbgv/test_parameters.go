@@ -1,6 +1,6 @@
 package mpbgv
 
-import "github.com/luxfi/lattice/v7/schemes/bgv"
+import "lux.network/lattice/v7/schemes/bgv"
 
 var (
 

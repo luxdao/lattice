@@ -8,9 +8,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/multiparty"
-	"github.com/luxfi/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/multiparty"
+	"lux.network/lattice/v7/utils/sampling"
 )
 
 // This example showcases the use of the multiparty package to generate an evaluation key in a multiparty setting.

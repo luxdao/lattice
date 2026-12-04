@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/luxfi/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/utils/sampling"
 )
 
 func BenchmarkNTT(b *testing.B) {

@@ -8,13 +8,13 @@ import (
 	"math/big"
 	"slices"
 
-	ltcommon "github.com/luxfi/lattice/v7/circuits/ckks/lintrans"
-	"github.com/luxfi/lattice/v7/circuits/common/lintrans"
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/schemes/ckks"
-	"github.com/luxfi/lattice/v7/utils"
-	"github.com/luxfi/lattice/v7/utils/bignum"
+	ltcommon "lux.network/lattice/v7/circuits/ckks/lintrans"
+	"lux.network/lattice/v7/circuits/common/lintrans"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/schemes/ckks"
+	"lux.network/lattice/v7/utils"
+	"lux.network/lattice/v7/utils/bignum"
 )
 
 // Type is a type used to distinguish between different discrete Fourier transformations.

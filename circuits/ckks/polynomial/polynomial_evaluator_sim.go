@@ -5,11 +5,11 @@ import (
 	"math/big"
 	"math/bits"
 
-	"github.com/luxfi/lattice/v7/circuits/common/polynomial"
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/schemes/ckks"
-	"github.com/luxfi/lattice/v7/utils"
-	"github.com/luxfi/lattice/v7/utils/bignum"
+	"lux.network/lattice/v7/circuits/common/polynomial"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/schemes/ckks"
+	"lux.network/lattice/v7/utils"
+	"lux.network/lattice/v7/utils/bignum"
 )
 
 // simEvaluator is a struct used to pre-compute the scaling

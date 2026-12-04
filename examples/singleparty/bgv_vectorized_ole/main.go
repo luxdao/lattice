@@ -6,9 +6,9 @@ import (
 	"math/big"
 	"time"
 
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/utils/bignum"
-	"github.com/luxfi/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/utils/bignum"
+	"lux.network/lattice/v7/utils/sampling"
 )
 
 // Vectorized oblivious evaluation is a two-party protocol for the function f(x) = ax + b where a sender

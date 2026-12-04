@@ -13,12 +13,12 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/ring/ringqp"
-	"github.com/luxfi/lattice/v7/utils"
-	"github.com/luxfi/lattice/v7/utils/buffer"
-	"github.com/luxfi/lattice/v7/utils/sampling"
-	"github.com/luxfi/lattice/v7/utils/structs"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/ring/ringqp"
+	"lux.network/lattice/v7/utils"
+	"lux.network/lattice/v7/utils/buffer"
+	"lux.network/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/utils/structs"
 )
 
 var flagParamString = flag.String("params", "", "specify the test cryptographic parameters as a JSON string. Overrides -short and -long.")

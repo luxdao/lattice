@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/luxfi/lattice/v7/ring"
+	"lux.network/lattice/v7/ring"
 )
 
 // CiphertextPool manages a pool of ciphertext buffers for reuse.

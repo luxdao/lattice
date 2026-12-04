@@ -4,19 +4,19 @@
 // Package wire is lattice's wire-format hardening boundary.
 //
 // LP-107 Phase 3 (cycle-free portion): lattice consumes
-// luxfi/math/codec for bounded decoding of untrusted wire data.
-// luxfi/math/codec does NOT import any lattice package, so this is a
+// lux.network/math/codec for bounded decoding of untrusted wire data.
+// lux.network/math/codec does NOT import any lattice package, so this is a
 // safe one-way dependency.
 //
 // The full Phase 3 inversion (lattice/ring delegating to
-// luxfi/math/ntt for the canonical NTT body) requires moving ~5K LoC
-// of NTT/Montgomery code from lattice/ring into luxfi/math/ntt; that
+// lux.network/math/ntt for the canonical NTT body) requires moving ~5K LoC
+// of NTT/Montgomery code from lattice/ring into lux.network/math/ntt; that
 // migration is queued as a separate work-item, since its surface
 // touches every downstream consumer of lattice/ring.
 //
 // In the meantime, lattice/wire shows that lattice CAN consume the
 // math substrate where the dependency direction allows: codec
-// hardening lives once, in luxfi/math/codec, and is reused uniformly
+// hardening lives once, in lux.network/math/codec, and is reused uniformly
 // across pulsar, lens, fhe, lattice.
 package wire
 
@@ -24,7 +24,7 @@ import (
 	"bytes"
 	"fmt"
 
-	"github.com/luxfi/math/codec"
+	"lux.network/math/codec"
 )
 
 // MaxLatticeWireUintSliceLen — bound for any uint64 slice that

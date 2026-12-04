@@ -5,8 +5,8 @@ import (
 	"math"
 	"math/big"
 
-	"github.com/luxfi/lattice/v7/utils/bignum"
-	"github.com/luxfi/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/utils/bignum"
+	"lux.network/lattice/v7/utils/sampling"
 )
 
 const (

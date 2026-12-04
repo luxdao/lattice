@@ -6,8 +6,8 @@ import (
 	"math/rand"
 	"slices"
 
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/schemes/bgv"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/schemes/bgv"
 )
 
 func main() {

@@ -33,7 +33,7 @@ typedef struct LatticeNTTContext LatticeNTTContext;
 LatticeNTTContext* lattice_ntt_create(uint32_t N, uint64_t Q);
 
 // Montgomery-form constructor: roots/constants come from
-// luxfi/lattice/v7/ring.SubRing so the Metal output is byte-equal to
+// lux.network/lattice/v7/ring.SubRing so the Metal output is byte-equal to
 // ring.NTTStandard. Roots arrays are length N (not N/2 -- the ring API
 // stores in bit-reversed order with index 0 reserved).
 LatticeNTTContext* lattice_ntt_create_montgomery(uint32_t N, uint64_t Q,

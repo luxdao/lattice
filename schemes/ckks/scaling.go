@@ -3,8 +3,8 @@ package ckks
 import (
 	"math/big"
 
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/utils/bignum"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/utils/bignum"
 )
 
 func bigComplexToRNSScalar(r *ring.Ring, scale *big.Float, cmplx *bignum.Complex) (RNSReal, RNSImag ring.RNSScalar) {

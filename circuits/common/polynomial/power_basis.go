@@ -6,11 +6,11 @@ import (
 	"io"
 	"math/bits"
 
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/schemes"
-	"github.com/luxfi/lattice/v7/utils/bignum"
-	"github.com/luxfi/lattice/v7/utils/buffer"
-	"github.com/luxfi/lattice/v7/utils/structs"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/schemes"
+	"lux.network/lattice/v7/utils/bignum"
+	"lux.network/lattice/v7/utils/buffer"
+	"lux.network/lattice/v7/utils/structs"
 )
 
 // PowerBasis is a struct storing powers of a ciphertext.

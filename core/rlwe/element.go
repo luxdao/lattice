@@ -7,11 +7,11 @@ import (
 	"math/bits"
 
 	"github.com/google/go-cmp/cmp"
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/ring/ringqp"
-	"github.com/luxfi/lattice/v7/utils/buffer"
-	"github.com/luxfi/lattice/v7/utils/sampling"
-	"github.com/luxfi/lattice/v7/utils/structs"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/ring/ringqp"
+	"lux.network/lattice/v7/utils/buffer"
+	"lux.network/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/utils/structs"
 )
 
 // ElementInterface is a common interface for [Ciphertext] and [Plaintext] types.

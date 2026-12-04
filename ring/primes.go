@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/luxfi/lattice/v7/utils/bignum"
+	"lux.network/lattice/v7/utils/bignum"
 )
 
 // IsPrime applies the Baillie-PSW, which is 100% accurate for numbers bellow 2^64.

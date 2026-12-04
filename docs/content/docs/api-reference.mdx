@@ -14,7 +14,7 @@ Comprehensive API documentation for all Lattice packages and functions.
 Foundation for all lattice-based operations providing modular arithmetic for polynomials.
 
 ```go
-import "github.com/luxfi/lattice/v6/ring"
+import "lux.network/lattice/v6/ring"
 ```
 
 #### Types
@@ -68,7 +68,7 @@ func (r *Ring) Reduce(p1, p2 *Poly)
 Core cryptographic operations for Ring Learning With Errors.
 
 ```go
-import "github.com/luxfi/lattice/v6/core/rlwe"
+import "lux.network/lattice/v6/core/rlwe"
 ```
 
 #### Types
@@ -159,7 +159,7 @@ func NewDecryptor(params Parameters, sk *SecretKey) Decryptor
 Approximate arithmetic over complex/real numbers.
 
 ```go
-import "github.com/luxfi/lattice/v6/schemes/ckks"
+import "lux.network/lattice/v6/schemes/ckks"
 ```
 
 #### Parameters
@@ -239,7 +239,7 @@ func NewEvaluator(params Parameters, evk *EvaluationKeySet) Evaluator
 Exact arithmetic over integers modulo a plaintext modulus.
 
 ```go
-import "github.com/luxfi/lattice/v6/schemes/bgv"
+import "lux.network/lattice/v6/schemes/bgv"
 ```
 
 #### Parameters
@@ -302,7 +302,7 @@ type Evaluator interface {
 Distributed cryptographic protocols for threshold operations.
 
 ```go
-import "github.com/luxfi/lattice/v6/multiparty"
+import "lux.network/lattice/v6/multiparty"
 ```
 
 #### Threshold Key Generation
@@ -363,7 +363,7 @@ func (rkg *RKGProtocol) GenRelinearizationKey(shares2 []*RKGShare) *Relinearizat
 Bootstrapping for noise reduction in CKKS.
 
 ```go
-import "github.com/luxfi/lattice/v6/circuits/ckks/bootstrapping"
+import "lux.network/lattice/v6/circuits/ckks/bootstrapping"
 ```
 
 #### Bootstrapper
@@ -399,7 +399,7 @@ func (btp *Bootstrapper) BootstrapMany(cts []*Ciphertext) ([]*Ciphertext, error)
 Comparison operations for CKKS.
 
 ```go
-import "github.com/luxfi/lattice/v6/circuits/ckks/comparison"
+import "lux.network/lattice/v6/circuits/ckks/comparison"
 ```
 
 #### Comparison Functions
@@ -429,7 +429,7 @@ func (comp *Comparison) Step(ct *Ciphertext, threshold float64) (*Ciphertext, er
 Minimax polynomial approximation.
 
 ```go
-import "github.com/luxfi/lattice/v6/circuits/ckks/minimax"
+import "lux.network/lattice/v6/circuits/ckks/minimax"
 ```
 
 #### Polynomial Approximation
@@ -459,7 +459,7 @@ func EvaluatePolynomial(eval Evaluator, ct *Ciphertext, coeffs []float64) (*Ciph
 Arbitrary precision arithmetic.
 
 ```go
-import "github.com/luxfi/lattice/v6/utils/bignum"
+import "lux.network/lattice/v6/utils/bignum"
 ```
 
 #### Complex Numbers
@@ -485,7 +485,7 @@ func (c *Complex) Quo(a, b *Complex) *Complex
 Cryptographically secure random sampling.
 
 ```go
-import "github.com/luxfi/lattice/v6/utils/sampling"
+import "lux.network/lattice/v6/utils/sampling"
 ```
 
 #### Random Number Generation
@@ -597,8 +597,8 @@ package main
 
 import (
     "fmt"
-    "github.com/luxfi/lattice/v6/core/rlwe"
-    "github.com/luxfi/lattice/v6/schemes/ckks"
+    "lux.network/lattice/v6/core/rlwe"
+    "lux.network/lattice/v6/schemes/ckks"
 )
 
 func main() {

@@ -1,16 +1,16 @@
 // Copyright (c) 2026 Lux Industries Inc.
 // SPDX-License-Identifier: BSD-3-Clause
 //
-// Thin shim over github.com/luxfi/math/ntt/subring.
-// LP-107 Phase 3 inverted the dependency: luxfi/math owns the
+// Thin shim over lux.network/math/ntt/subring.
+// LP-107 Phase 3 inverted the dependency: lux.network/math owns the
 // Montgomery / Barrett body. This package re-exports it so
-// downstream consumers (luxfi/pulsar, luxfi/fhe, luxfi/threshold,
-// luxfi/multiparty, ...) see no source change.
+// downstream consumers (lux.network/pulsar, lux.network/fhe, lux.network/threshold,
+// lux.network/multiparty, ...) see no source change.
 
 package ring
 
 import (
-	"github.com/luxfi/math/ntt/subring"
+	"lux.network/math/ntt/subring"
 )
 
 // MForm switches a to the Montgomery domain by computing a*2^64 mod q.

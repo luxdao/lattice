@@ -1,11 +1,11 @@
-module github.com/luxfi/lattice/v7
+module lux.network/lattice/v7
 
 go 1.27.1
 
 require (
 	github.com/ALTree/bigfloat v0.2.0
 	github.com/google/go-cmp v0.7.0
-	github.com/luxfi/math v1.4.1
+	lux.network/math v1.5.4
 	github.com/stretchr/testify v1.11.1
 	golang.org/x/crypto v0.52.0
 	golang.org/x/exp v0.0.0-20260529124908-c761662dc8c9

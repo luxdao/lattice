@@ -5,8 +5,8 @@ import (
 	"runtime"
 	"sync"
 
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/ring"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/ring"
 )
 
 // errMismatchedTestPolyLen is returned for every input slot when len(testPolys)
@@ -32,7 +32,7 @@ var errMismatchedTestPolyLen = errors.New("blindrot: BatchEvaluate: len(testPoly
 // keys for the same indices (the in-tree MemBlindRotationEvaluationKeySet
 // satisfies this — it is a fixed slice of pointers).
 //
-// Per PERFORMANCE.md §4 (luxfi/fhe), the M1 Max P-core ceiling is ~5.84× at
+// Per PERFORMANCE.md §4 (lux.network/fhe), the M1 Max P-core ceiling is ~5.84× at
 // N≥16; the goroutine fan-out saturates the 8 P-cores. The Metal batch path
 // is excluded by design until the metal_batch_bootstrap kernel ships in
 // luxcpp/lattice/src/metal/ (PERFORMANCE.md §6 G3). When it lands, this

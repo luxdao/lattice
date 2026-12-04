@@ -4,11 +4,11 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/ring/ringqp"
-	"github.com/luxfi/lattice/v7/utils/sampling"
-	"github.com/luxfi/lattice/v7/utils/structs"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/ring/ringqp"
+	"lux.network/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/utils/structs"
 )
 
 // Thresholdizer is a type for generating secret-shares of [ringqp.Poly] types such that

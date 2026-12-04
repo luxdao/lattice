@@ -8,7 +8,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/luxfi/math/codec"
+	"lux.network/math/codec"
 )
 
 func encodeUvarint(out *bytes.Buffer, v uint64) {
@@ -21,7 +21,7 @@ func encodeUvarint(out *bytes.Buffer, v uint64) {
 
 // TestValidateUintSliceFrame_RejectsHugeLength is the regression test
 // for lattice issue #4 (Vector[T].ReadFrom unbounded allocation),
-// now centralized through luxfi/math/codec.Reader. The lattice repo
+// now centralized through lux.network/math/codec.Reader. The lattice repo
 // itself can now reject the same attack input class through the
 // substrate — completing the LP-107 cycle: pulsar, lens, fhe, AND
 // lattice all reject the same byte input identically.

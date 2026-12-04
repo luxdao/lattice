@@ -3,7 +3,7 @@ package ring
 import (
 	"encoding/binary"
 
-	"github.com/luxfi/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/utils/sampling"
 )
 
 // CBDSampler keeps the state of a constant-time Centered Binomial Distribution

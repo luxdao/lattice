@@ -1,9 +1,9 @@
 package bootstrapping
 
 import (
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/schemes/ckks"
-	"github.com/luxfi/lattice/v7/utils/bignum"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/schemes/ckks"
+	"lux.network/lattice/v7/utils/bignum"
 )
 
 // SecretKeyBootstrapper is an implementation of the [rlwe.Bootstrapping] interface that

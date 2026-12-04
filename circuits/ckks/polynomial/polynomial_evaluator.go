@@ -3,10 +3,10 @@ package polynomial
 import (
 	"fmt"
 
-	"github.com/luxfi/lattice/v7/circuits/common/polynomial"
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/schemes/ckks"
-	"github.com/luxfi/lattice/v7/utils/bignum"
+	"lux.network/lattice/v7/circuits/common/polynomial"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/schemes/ckks"
+	"lux.network/lattice/v7/utils/bignum"
 )
 
 // Evaluator is a wrapper of the [polynomial.Evaluator].

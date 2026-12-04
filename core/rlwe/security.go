@@ -1,6 +1,6 @@
 package rlwe
 
-import "github.com/luxfi/lattice/v7/ring"
+import "lux.network/lattice/v7/ring"
 
 const (
 	// XsUniformTernary is the standard deviation of a ternary key with uniform distribution

@@ -291,7 +291,7 @@ func ReadUint64(r Reader, c *uint64) (n int64, err error) {
 // fill, the function returns ErrZeroProgress instead of recursing. Prior to
 // this guard, a malicious upstream length prefix combined with a sparse
 // Reader would exhaust the goroutine stack (issue discovered by
-// luxfi/warp/pulsar FuzzPulseDeserialize, seed ccdb090e0ca0007b).
+// lux.network/warp/pulsar FuzzPulseDeserialize, seed ccdb090e0ca0007b).
 //
 // The recursion in the original lattigo implementation has been replaced
 // with an in-place loop, so this function now uses O(1) stack regardless of

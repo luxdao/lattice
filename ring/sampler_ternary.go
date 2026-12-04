@@ -5,7 +5,7 @@ import (
 	"math"
 	"math/bits"
 
-	"github.com/luxfi/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/utils/sampling"
 )
 
 const ternarySamplerPrecision = uint64(56)

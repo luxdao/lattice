@@ -3,8 +3,8 @@ package examples
 import (
 	"testing"
 
-	"github.com/luxfi/lattice/v7/schemes/bgv"
-	"github.com/luxfi/lattice/v7/schemes/ckks"
+	"lux.network/lattice/v7/schemes/bgv"
+	"lux.network/lattice/v7/schemes/ckks"
 )
 
 func TestExampleParams(t *testing.T) {

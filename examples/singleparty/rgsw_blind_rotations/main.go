@@ -6,10 +6,10 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/luxfi/lattice/v7/core/rgsw/blindrot"
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/utils"
+	"lux.network/lattice/v7/core/rgsw/blindrot"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/utils"
 )
 
 // Function to evaluate

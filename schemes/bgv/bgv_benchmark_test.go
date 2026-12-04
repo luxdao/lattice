@@ -5,7 +5,7 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/luxfi/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/core/rlwe"
 )
 
 func BenchmarkBGV(b *testing.B) {

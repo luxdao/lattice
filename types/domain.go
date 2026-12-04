@@ -42,7 +42,7 @@ const (
 	PolyDomainNTTStandard PolyDomain = 2
 
 	// PolyDomainNTTMontgomery: NTT/evaluation-form, Montgomery-encoded.
-	// This is the form produced by Ring.NTT in luxfi/lattice and consumed by
+	// This is the form produced by Ring.NTT in lux.network/lattice and consumed by
 	// Montgomery-domain pointwise multiplication.
 	PolyDomainNTTMontgomery PolyDomain = 3
 )

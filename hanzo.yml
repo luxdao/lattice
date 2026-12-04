@@ -1,4 +1,4 @@
-# Native CI for luxfi/lattice, on the git.hanzo.ai runner fleet.
+# Native CI for lux.network/lattice, on the git.hanzo.ai runner fleet.
 #
 # No images: this is a library. What it ships is the module itself, so the
 # whole pipeline is the gate below.

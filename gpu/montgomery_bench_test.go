@@ -5,7 +5,7 @@ package gpu
 import (
 	"testing"
 
-	"github.com/luxfi/lattice/v7/ring"
+	"lux.network/lattice/v7/ring"
 )
 
 // BenchmarkMontGPU_Forward measures the Montgomery-form Metal NTT in

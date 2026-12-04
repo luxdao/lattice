@@ -6,11 +6,11 @@ import (
 
 	"github.com/google/go-cmp/cmp"
 
-	"github.com/luxfi/lattice/v7/circuits/ckks/dft"
-	"github.com/luxfi/lattice/v7/circuits/ckks/mod1"
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/schemes/ckks"
-	"github.com/luxfi/lattice/v7/utils"
+	"lux.network/lattice/v7/circuits/ckks/dft"
+	"lux.network/lattice/v7/circuits/ckks/mod1"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/schemes/ckks"
+	"lux.network/lattice/v7/utils"
 )
 
 // Parameters is a struct storing the parameters

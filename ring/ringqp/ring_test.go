@@ -3,10 +3,10 @@ package ringqp
 import (
 	"testing"
 
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/utils/buffer"
-	"github.com/luxfi/lattice/v7/utils/sampling"
-	"github.com/luxfi/lattice/v7/utils/structs"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/utils/buffer"
+	"lux.network/lattice/v7/utils/sampling"
+	"lux.network/lattice/v7/utils/structs"
 
 	"github.com/stretchr/testify/require"
 )

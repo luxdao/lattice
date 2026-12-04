@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/utils"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/utils"
 )
 
 // RingPackingEvaluator is an evaluator for Ring-LWE packing operations.

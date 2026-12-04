@@ -7,7 +7,7 @@
 //
 // Default build (no cgo, or no `-tags gpu`) routes Forward/Backward
 // through the canonical pure-Go Montgomery NTT in
-// github.com/luxfi/lattice/v7/ring (SubRing.NTT / INTT). There is one
+// lux.network/lattice/v7/ring (SubRing.NTT / INTT). There is one
 // and only one Go implementation of the Montgomery NTT in the Lux
 // stack — this file does not re-implement it, only delegates.
 //
@@ -22,10 +22,10 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/luxfi/lattice/v7/ring"
+	"lux.network/lattice/v7/ring"
 )
 
-// MontgomeryNTTContext binds a luxfi/lattice/v7/ring.SubRing to the
+// MontgomeryNTTContext binds a lux.network/lattice/v7/ring.SubRing to the
 // pure-Go Montgomery NTT path. Forward and Backward delegate directly
 // to ring.SubRing.NTT and ring.SubRing.INTT — the canonical Go
 // implementation. There is no re-implementation here; this struct is

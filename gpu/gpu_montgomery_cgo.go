@@ -37,10 +37,10 @@ import (
 	"sync/atomic"
 	"unsafe"
 
-	"github.com/luxfi/lattice/v7/ring"
+	"lux.network/lattice/v7/ring"
 )
 
-// MontgomeryNTTContext binds a luxfi/lattice/v7/ring.SubRing to a
+// MontgomeryNTTContext binds a lux.network/lattice/v7/ring.SubRing to a
 // GPU-resident NTT context. The output of Forward and Backward is
 // byte-equal to the pure-Go ring.SubRing.NTT and INTT for the same
 // inputs.

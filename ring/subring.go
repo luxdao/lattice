@@ -5,8 +5,8 @@ import (
 	"math/big"
 	"math/bits"
 
-	"github.com/luxfi/lattice/v7/utils"
-	"github.com/luxfi/lattice/v7/utils/factorization"
+	"lux.network/lattice/v7/utils"
+	"lux.network/lattice/v7/utils/factorization"
 )
 
 // SubRing is a struct storing precomputation

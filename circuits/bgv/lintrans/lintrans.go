@@ -2,11 +2,11 @@
 package lintrans
 
 import (
-	"github.com/luxfi/lattice/v7/circuits/common/lintrans"
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/schemes"
-	"github.com/luxfi/lattice/v7/schemes/bgv"
-	"github.com/luxfi/lattice/v7/utils"
+	"lux.network/lattice/v7/circuits/common/lintrans"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/schemes"
+	"lux.network/lattice/v7/schemes/bgv"
+	"lux.network/lattice/v7/utils"
 )
 
 // Diagonals is a wrapper of [lintrans.Diagonals].

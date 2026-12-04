@@ -4,10 +4,10 @@ import (
 	"fmt"
 	"math/bits"
 
-	"github.com/luxfi/lattice/v7/core/rlwe"
-	"github.com/luxfi/lattice/v7/schemes"
-	"github.com/luxfi/lattice/v7/utils"
-	"github.com/luxfi/lattice/v7/utils/bignum"
+	"lux.network/lattice/v7/core/rlwe"
+	"lux.network/lattice/v7/schemes"
+	"lux.network/lattice/v7/utils"
+	"lux.network/lattice/v7/utils/bignum"
 )
 
 // CoefficientGetter defines an interface to get the coefficients of a Polynomial.

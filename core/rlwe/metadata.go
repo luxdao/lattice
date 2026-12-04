@@ -7,8 +7,8 @@ import (
 	"math/big"
 
 	"github.com/google/go-cmp/cmp"
-	"github.com/luxfi/lattice/v7/ring"
-	"github.com/luxfi/lattice/v7/utils/bignum"
+	"lux.network/lattice/v7/ring"
+	"lux.network/lattice/v7/utils/bignum"
 )
 
 // MetaData is a struct storing metadata.
